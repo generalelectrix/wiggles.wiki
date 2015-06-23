@@ -4,6 +4,9 @@ pyqtgraph runs on top of either PyQt or PySide; installation is easy with homebr
 ```
 brew install pyqt
 ```
-
-It looks like PySide had some nice features but development to support Qt5 has stalled, so PyQt is the way to go.
+To make this work with virtualenvs, you'll need to symlink the pyqt installation into your virtualenv (replace path components/version numbers where appropriate)
+```bash
+$ ln -s /usr/local/Cellar/sip/4.15.5/lib/python3.4/site-packages/*.* ~/{VIRTUALENVHOME}/{VIRTUALENVNAME}/lib/python3.4/site-packages/
+$ ln -s /usr/local/Cellar/pyqt/4.10.4/lib/python3.4/site-packages/PyQt4/*.* ~/{VIRTUALENVHOME}/{VIRTUALENVNAME}/lib/python3.4/site-packages/PyQt4
+```
 
